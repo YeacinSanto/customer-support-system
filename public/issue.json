@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User cannot log in to the platform.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": 2,
+    "title": "Payment gateway error",
+    "description": "Transactions fail with error code 502.",
+    "customer": "Bob Smith",
+    "priority": "Critical",
+    "status": "In-Progress",
+    "createdAt": "2026-03-09"
+  },
+  {
+    "id": 3,
+    "title": "Profile picture upload not working",
+    "description": "Users cannot upload or change profile pictures.",
+    "customer": "Charlie Brown",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": 4,
+    "title": "App crashes on startup",
+    "description": "Mobile app crashes immediately after opening.",
+    "customer": "Diana Prince",
+    "priority": "Critical",
+    "status": "In-Progress",
+    "createdAt": "2026-03-07"
+  },
+  {
+    "id": 5,
+    "title": "Incorrect billing amount",
+    "description": "Invoice shows higher amount than expected.",
+    "customer": "Ethan Hunt",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2026-03-06"
+  },
+  {
+    "id": 6,
+    "title": "Password reset email not received",
+    "description": "Users do not get the reset link in email.",
+    "customer": "Fiona Gallagher",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": 7,
+    "title": "Search functionality slow",
+    "description": "Search queries take too long to return results.",
+    "customer": "George Martin",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2026-03-04"
+  },
+  {
+    "id": 8,
+    "title": "Notifications not showing",
+    "description": "Push notifications are not received by users.",
+    "customer": "Hannah Baker",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2026-03-03"
+  },
+  {
+    "id": 9,
+    "title": "Cannot add items to cart",
+    "description": "Shopping cart does not accept new items.",
+    "customer": "Ian Somerhalder",
+    "priority": "Critical",
+    "status": "In-Progress",
+    "createdAt": "2026-03-02"
+  },
+  {
+    "id": 10,
+    "title": "App layout broken on tablet",
+    "description": "UI elements are misaligned on tablet devices.",
+    "customer": "Julia Roberts",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": 11,
+    "title": "Error 404 on profile page",
+    "description": "Profile page shows 404 for some users.",
+    "customer": "Kevin Durant",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2026-02-28"
+  },
+  {
+    "id": 12,
+    "title": "Video playback issues",
+    "description": "Videos freeze or fail to play in the app.",
+    "customer": "Laura Palmer",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2026-02-27"
+  },
+  {
+    "id": 13,
+    "title": "Multi-factor authentication not working",
+    "description": "Users cannot complete MFA login process.",
+    "customer": "Michael Scott",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2026-02-26"
+  },
+  {
+    "id": 14,
+    "title": "Export CSV option missing",
+    "description": "Users cannot export reports as CSV.",
+    "customer": "Nancy Drew",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2026-02-25"
+  },
+  {
+    "id": 15,
+    "title": "App notifications delayed",
+    "description": "Push notifications arrive with a significant delay.",
+    "customer": "Oscar Wilde",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2026-02-24"
+  }
+]

@@ -1,0 +1,27 @@
+.in-progress {
+    background-image: 
+        linear-gradient(rgba(123, 74, 238, 0.8), rgba(0,0,0,0.8)),
+        url('/vector2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.resolve {
+    background-image: 
+        linear-gradient(rgba(65, 223, 65, 0.8), rgba(0,0,0,0.8)),
+        url('/vector1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.rotate {
+    transform: scaleX(-1);
+}
