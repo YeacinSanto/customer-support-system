@@ -3,6 +3,7 @@ import './App.css'
 import Hero from './Components/Hero/Hero'
 import NavBar from './Components/NavBar/NavBar'
 import Main from './Components/Main/Main'
+import Footer from './Components/Footer/Footer'
 
 const fetchIssues = async () =>{
   const res = await fetch("/issue.json")
@@ -34,6 +35,7 @@ function App() {
           setResolved={setResolved}
         />
       </Suspense>
+      <Footer></Footer>
 
     </div>
   )
